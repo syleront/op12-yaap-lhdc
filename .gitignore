@@ -1,0 +1,11 @@
+# build outputs
+/build/
+/out/
+# proprietary OxygenOS file: extracted locally (tools/extract_blob.sh, docs/BUILDING.md), never committed
+/module/blobs/*.so
+# private working notes and local drafts, not published
+/AGENTS.md
+/CLAUDE.md
+/docs/TELEGRAM_POST.md
+# agent tooling
+.claude/

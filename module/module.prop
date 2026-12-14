@@ -1,0 +1,6 @@
+id=yaap_lhdc
+name=LHDC v5 for YAAP
+version=v1.0
+versionCode=1
+author=Syleront
+description=Turns on Android 17's built-in LHDC v5 Bluetooth encoder and adds a software A2DP output for it. Checks and patches the ROM's own files at every boot. Reboot to activate.
