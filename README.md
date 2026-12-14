@@ -15,10 +15,9 @@ the phone's DSP exactly as before. LHDC is encoded on the CPU, as on Pixels and 
 
 Tested on YAAP 17-Calypso-waffle-20261208 (`CP2A.260605.016`) with KernelSU-Next and OnePlus Buds Pro 3 (LHDC v5, 48 kHz / 24 bit).
 How it works: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md). Building it yourself: [docs/BUILDING.md](docs/BUILDING.md).
-Releases contain the ready zip.
 
 ## Install
-1. KernelSU-Next app → Modules → Install → `yaap_lhdc-v1.0.zip` (from Releases, or `out/` after a build).
+1. KernelSU-Next app → Modules → Install → `yaap_lhdc-v1.0.zip` (or `out/` after a build).
    The installer runs the same checks and refuses if your ROM doesn't fit.
 2. Reboot.
 3. The module's description should read "Active: LHDC v5 switched on …". Details:
